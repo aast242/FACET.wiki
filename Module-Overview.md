@@ -1,4 +1,3 @@
-# Module overview
 FACET consists of four modules that each perform different functions. Each module has at least one 'alias' that can be used to direct FACET to that module. 
 
 ## 1. database
