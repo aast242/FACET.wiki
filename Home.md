@@ -8,7 +8,7 @@
 
 
 # Usage
-* [Module Overview]() - What each module is, plus how and when to use them
+* [Module Overview](https://github.com/aast242/FACET/wiki/Module-Overview) - What each module is, plus how and when to use them
 * [Common BLAST-like Module Options (db, dbf, and outfile)]() - Options that apply to all of the modules that cull BLAST results
 * [db-specific Options]() - Options that only apply to the database module
 * [dbf-specific Options]() - Options that only apply to the database-free module
