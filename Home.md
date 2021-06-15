@@ -14,4 +14,4 @@
 * [dbf-specific Options]() - Options that only apply to the database-free module
 * [outfile-specific Options]() - Options that only apply to the outfile module
 * [masker-specific Options]() - Options that only apply to the masker module
-* [Neat applications]() - Some novel applications of FACET that wouldn't initially jump out 
+* [Neat applications](https://github.com/aast242/FACET/wiki/Neat-Applications) - Some novel applications of FACET that wouldn't initially jump out 
