@@ -136,8 +136,9 @@ let's try applying the buffer to the 7kb alignment:
 [[/images/buffer_long_extend.png]]
 
 Woah! After extending the 7kb alignment by the buffer value, it completely envelops the 700bp LTR alignment! The 700bp
-alignment now fits the criteria for culling (see [Culling Alignments Enveloped by Another Alignment]()), and we end up
-with only the full-length, 7kb alignment in the final output:
+alignment now fits the criteria for culling 
+(see [Culling Alignments Enveloped by Another Alignment](https://github.com/aast242/FACET/wiki/About#culling-alignments-that-are-approximately-the-same-length-in-the-same-region)),
+and we end up with only the full-length 7kb alignment in the final output:
 
 [[/images/buffer_situation_final.png]]
 
