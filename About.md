@@ -10,7 +10,7 @@ Take a simple Long Terminal Repeat (LTR) retrotransposon, for example:
 [[/images/LTR_transposon.png]]
 
 In this example, this element has inserted into unique genomic sequence (black flanking lines).
-This LTR transposon has direct LTRs at each end (grey) and unique transposon sequence in the middle (blue).
+This LTR transposon has direct LTRs at each end (blue) and unique transposon sequence in the middle (grey).
 If we were to search for this element in a BLAST database, **_three_** alignments would be 
 returned per full-length copy! Our output would look something like this (each line represents one BLAST alignment,
 colors correspond to regions in the example transposon): 
@@ -98,7 +98,7 @@ However, it _is_ enveloped by both of the alignments together. This situation lo
 
 [[/images/two_envelop_nocolor.png]]
 
-In this example, the top and bottom alignments overlap slightly, meaning anything in the range between them should be 
+In this example, the top and bottom alignments overlap slightly, meaning anything in the range they span should be 
 considered redundant and culled from the output. The middle alignment meets these criteria and is culled:
 
 [[/images/two_envelop_wcolor.png]]
@@ -124,8 +124,8 @@ transposons:
 _(Note that the 7kb alignment extends off to the right of the image)_
 
 Without a buffer value, both of these alignments would be kept in the final output because FACET maintains partial 
-overlaps. Knowing something about the biology of the situation, though, we know that the 700bp alignment is just 
-an LTR that is mostly contained in the 7kb alignment. Enter the `--buffer` flag. The buffer artificially extends each
+overlaps. Having insights on the biology of the situation, we know that the 700bp alignment is just 
+an LTR that is mostly contained in the 7kb alignment. Enter the `--buffer` flag, which artificially extends each
 alignment during culling comparisons, allowing for some 'fuzziness' in alignments. Let's apply the buffer to the LTR:
 
 [[/images/buffer_LTR_extend.png]]

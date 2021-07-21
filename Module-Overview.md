@@ -1,9 +1,9 @@
-FACET consists of four modules that each perform different functions.
+FACET consists of five modules that perform different functions.
 Each module has at least one 'alias' that can be used to direct FACET to that module 
 (e.g., the `database` module can be called using `FACET database ` OR `FACET db`).
 
 ## 1. database
-The `database` module makes a BLAST database, searches that database, and outputs BLAST alignments at the 
+The `database` module creates a BLAST database, searches the database, and outputs BLAST alignments at the 
 user's desired level of cleanliness in a variety of file formats. Creating a database has the advantage of 
 being able to use BLAST's `--num_threads` flag, which can significantly speed up larger searches. 
 This is the module I usually use when doing genome x genome comparisons.
