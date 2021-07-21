@@ -1,9 +1,9 @@
-#Searching a fungal genome using the outfile module
+# Searching a fungal genome using the outfile module
 The files used to perform this example can be found in `bin/examples/`
 
 All example commands assume the subject and query files are in the same directory.
 
-###Inputs
+### Inputs
 * Our subject file will be `LpKY97.fasta`
   * This is a fungal genome which has been resolved to the chromosome level. It can also be downloaded 
     [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_012272995.1/).
@@ -14,7 +14,7 @@ All example commands assume the subject and query files are in the same director
 Our goal in this example is to generate a CSV file containing non-redundant locations of `MoTeR` and `MAGGY`
 transposable elements in the LpKY97 genome using FACET's outfile module. 
 
-###The Command
+### The Command
 To search the LpKY97 genome for MoTeR and MAGGY elements using the outfile module, we first need to generate an outfile!
 The following BLASTn command could be used to generate a raw output file:
 
@@ -37,7 +37,7 @@ That information should look something like this:
 
 [[facet_outfile_example.png]]
 
-####_NOTE:_
+#### _NOTE:_
 If you've looked at the other examples, you may have noticed that the outfile module retained more alignments than
 the database/db-free modules (148 in db/dbf vs 151 in outfile)
 
@@ -46,7 +46,7 @@ When we fed the outfile into FACET, we also did not specify an evalue cutoff.
 Because there was no evalue filtering, 3 additional alignments with evalues > 1e-15 made it into the final output of
 the outfile module. These alignments were automatically filtered out in the db/dbf modules.
 
-###The Output
+### The Output
 Once FACET has finished (this should take less than five seconds), there will be a new directory present in 
 `bin/examples/`! This contains the output. Let's take a peek at it:
 

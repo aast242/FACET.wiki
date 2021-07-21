@@ -1,9 +1,9 @@
-#Searching a fungal genome using the database module
+# Searching a fungal genome using the database module
 The files used to perform this example can be found in `bin/examples/`
 
 All example commands assume the subject and query files are in the same directory.
 
-###Inputs
+### Inputs
 * Our subject file will be `LpKY97.fasta`
   * This is a fungal genome which has been resolved to the chromosome level. It can also be downloaded 
     [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_012272995.1/).
@@ -14,7 +14,7 @@ All example commands assume the subject and query files are in the same director
 Our goal in this example is to generate a CSV file containing non-redundant locations of `MoTeR` and `MAGGY`
 transposable elements in the LpKY97 genome using FACET's db module. 
 
-###The Command
+### The Command
 To search the LpKY97 genome for MoTeR and MAGGY elements using the db module, 
 the following FACET command should be used: 
 
@@ -28,7 +28,7 @@ something like this:
 
 [[/images/facet_db_example.png]]
 
-###The Output
+### The Output
 Once FACET has finished (this should take less than five seconds), there will be a new directory present in 
 `bin/examples/`! This contains the output. Let's take a peek at it:
 

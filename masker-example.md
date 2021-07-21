@@ -1,9 +1,9 @@
-#Masking a fungal genome using the masker module
+# Masking a fungal genome using the masker module
 The files used to perform this example can be found in `bin/examples/`
 
 All example commands assume the subject and query files are in the same directory.
 
-###Inputs
+### Inputs
 * Our genome file will be `LpKY97.fasta`
   * This is a fungal genome which has been resolved to the chromosome level. It can also be downloaded 
     [here](https://www.ncbi.nlm.nih.gov/assembly/GCA_012272995.1/).
@@ -11,7 +11,7 @@ All example commands assume the subject and query files are in the same director
 ### The Goal
 Our goal in this example is to mask all repetitive regions in the LpKY97 genome using FACET's masker module
 
-###The Command
+### The Command
 To mask all repetitive regions in the LpKY97 genome, the following FACET command can be used:
 
 ~~~
@@ -27,7 +27,7 @@ The end of that should look something like this:
 
 [[/images/masker_example.png]]
 
-###The Output
+### The Output
 Once FACET has finished (this may take a couple minutes depending on how large the genome is), a masked genome file
 will be output in the directory the program was called from. Lets take a peek at the head of the masked file:
 
