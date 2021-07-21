@@ -26,13 +26,13 @@ FACET will then use `LpKY97.fasta` as the subject and search it using `MoTeRs_MA
 Because we used the verbose flag (`-v`), information about what FACET is doing will be printed to the stdout.
 That information should look something like this:
 
-[[facet_dbf_example.png]]
+[[/images/facet_dbf_example.png]]
 
 ###The Output
 Once FACET has finished (this should take less than five seconds), there will be a new directory present in 
 `bin/examples/`! This contains the output. Let's take a peek at it:
 
-[[facet_db_example_file.png]]
+[[/images/facet_db_example_file.png]]
 
 We can see right away that there are truncated MoTeR elements and a few full-length MAGGY elements! 
 If the user wants other file formats, these can be output using various flags 

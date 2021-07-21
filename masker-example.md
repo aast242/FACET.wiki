@@ -25,13 +25,13 @@ you want more information on what constitutes a 'repetitive region', check
 Because we specified the verbose flag (`-v`), information about what FACET is doing will be printed to the stdout.
 The end of that should look something like this:
 
-[[masker_example.png]]
+[[/images/masker_example.png]]
 
 ###The Output
 Once FACET has finished (this may take a couple minutes depending on how large the genome is), a masked genome file
 will be output in the directory the program was called from. Lets take a peek at the head of the masked file:
 
-[[masker_example_file.png]]
+[[/images/masker_example_file.png]]
 
 We can easily see that some bases at the very beginning of the genome have been masked with lowercase n's.
 Mission accomplished!
